@@ -1,8 +1,8 @@
 {
  "source": "OpenStreetMap contributors (ODbL), as shown on BTC Map",
  "licence": "https://www.openstreetmap.org/copyright",
- "data_date": "2026-11-06",
- "count": 117,
+ "data_date": "2026-12-01",
+ "count": 116,
  "places": [
   {
    "id": "node/4062570770",
@@ -173,25 +173,6 @@
    "checked": "2022-10-01",
    "lightning": "yes",
    "onchain": null,
-   "operator": null
-  },
-  {
-   "id": "node/8837111119",
-   "name": "The Emporium",
-   "category": "cafe",
-   "group": "eat",
-   "town": "San Marcos La Laguna",
-   "lat": 14.72286,
-   "lon": -91.258587,
-   "phone": null,
-   "website": "https://www.facebook.com/emporium.atitlan",
-   "facebook": null,
-   "instagram": null,
-   "hours": "Mo-Su 08:00-18:00",
-   "survey": "2022-10-02",
-   "checked": "2023-05-11",
-   "lightning": "yes",
-   "onchain": "no",
    "operator": null
   },
   {
@@ -1891,8 +1872,8 @@
    "category": "massage",
    "group": "services",
    "town": "San Marcos La Laguna",
-   "lat": 14.723426,
-   "lon": -91.258995,
+   "lat": 14.723401,
+   "lon": -91.258988,
    "phone": "+502 44819853",
    "website": "https://www.smilecentergt.com/",
    "facebook": null,
