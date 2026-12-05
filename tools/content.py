@@ -16,7 +16,11 @@ Strings ending in _html may contain simple inline HTML (links, <strong>).
 
 SITE_URL = "https://itstomekk.github.io/bitcoin-lago/"
 LAST_UPDATED = "2026-11-05"
-DATA_DATE = "2026-10-19"
+import sys as _sys, pathlib as _pl  # noqa: E402
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))
+import livedata  # noqa: E402
+
+DATA_DATE = livedata.S["date"]  # live from data/merchants.json
 BTCMAP_COMMUNITY = "https://btcmap.org/community/lago-bitcoin/merchants"
 X_LAKEBITCOIN = "https://x.com/LakeBitcoin"
 
@@ -96,7 +100,7 @@ EN = {
     "lang": "en",
     "og_locale": "en_US",
     "title": "Bitcoin Lago | The Bitcoin community of Lake Atitlán, Guatemala",
-    "description": "Bitcoin Lago, Lake Atitlán's Bitcoin community since 2021: 117 places on a map (about 50 active today), school courses, meetups, and tours and help for visitors, paid in bitcoin.",
+    "description": "Bitcoin Lago, Lake Atitlán's Bitcoin community since 2021: @@places@@ places on a map (about 50 active today), school courses, meetups, and tours and help for visitors, paid in bitcoin.",
     "skip": "Skip to content",
     "brand": "Bitcoin Lago",
     "nav_label": "Main",
@@ -145,11 +149,11 @@ EN = {
     "photo_via": "Wikimedia Commons",
 
     "btc_h2": "Bitcoin on the lake",
-    "btc_lead": "117 places around Lake Atitlán have been listed on BTC Map over the years. About 50 of them take bitcoin actively today, from cafes and hotels to pharmacies and boat taxis.",
+    "btc_lead": "@@places@@ places around Lake Atitlán have been listed on BTC Map over the years. About 50 of them take bitcoin actively today, from cafes and hotels to pharmacies and boat taxis.",
     "btc_stat_active": "active today",
     "btc_active_note": "Active count: Eliazar, interviews of January and May 2026, and voice answers of November 2026 (about 50, still growing). Listed places: BTC Map.",
     "btc_count_link": "How the count changed since 2022",
-    "btc_listed": "117 places listed on BTC Map / OpenStreetMap, data of 2026-10-19.",
+    "btc_listed": "@@places@@ places listed on BTC Map / OpenStreetMap, data of @@date@@.",
     "btc_stat_places": "places listed",
     "btc_stat_ln": "tagged Lightning",
     "btc_stat_chain": "tagged on-chain",
@@ -249,9 +253,9 @@ EN = {
     "vsw_all": "All designs",
     "vsw_all_short": "All",
     "vx_title": "Design previews | Bitcoin Lago Community",
-    "vx_description": "Design previews of the Bitcoin Lago Community site for Lake Atitlán. Every finished design shares the same content and the 117-place dataset, in English and Spanish.",
+    "vx_description": "Design previews of the Bitcoin Lago Community site for Lake Atitlán. Every finished design shares the same content and the @@places@@-place dataset, in English and Spanish.",
     "vx_h1": "Compare the finished designs",
-    "vx_p": "Same words, same 117 places, same English and Spanish. Only the design changes. Open one, then use the Design switcher at the bottom of any page to compare.",
+    "vx_p": "Same words, same @@places@@ places, same English and Spanish. Only the design changes. Open one, then use the Design switcher at the bottom of any page to compare.",
     "vx_open": "Open design",
     "vx_baseline_h": "First design (baseline)",
     "vx_baseline_p": "The original build, still served at the root of this site.",
@@ -270,7 +274,7 @@ ES = {
     "lang": "es",
     "og_locale": "es_GT",
     "title": "Bitcoin Lago | La comunidad Bitcoin del Lago de Atitlán, Guatemala",
-    "description": "Bitcoin Lago, la comunidad Bitcoin del Lago de Atitlán desde 2021: 117 lugares en un mapa (unos 50 activos hoy), cursos, encuentros, y tours y ayuda para visitantes, con bitcoin.",
+    "description": "Bitcoin Lago, la comunidad Bitcoin del Lago de Atitlán desde 2021: @@places@@ lugares en un mapa (unos 50 activos hoy), cursos, encuentros, y tours y ayuda para visitantes, con bitcoin.",
     "skip": "Saltar al contenido",
     "brand": "Bitcoin Lago",
     "nav_label": "Principal",
@@ -319,11 +323,11 @@ ES = {
     "photo_via": "Wikimedia Commons",
 
     "btc_h2": "Bitcoin en el lago",
-    "btc_lead": "117 lugares alrededor del Lago de Atitlán se han registrado en BTC Map con los años. Unos 50 aceptan bitcoin activamente hoy, desde cafés y hoteles hasta farmacias y lanchas.",
+    "btc_lead": "@@places@@ lugares alrededor del Lago de Atitlán se han registrado en BTC Map con los años. Unos 50 aceptan bitcoin activamente hoy, desde cafés y hoteles hasta farmacias y lanchas.",
     "btc_stat_active": "activos hoy",
     "btc_active_note": "Comercios activos: Eliazar, entrevistas de enero y mayo de 2026, y respuestas de voz de noviembre de 2026 (unos 50, y en aumento). Lugares registrados: BTC Map.",
     "btc_count_link": "Cómo cambió la cifra desde 2022",
-    "btc_listed": "117 lugares registrados en BTC Map / OpenStreetMap, datos del 2026-10-19.",
+    "btc_listed": "@@places@@ lugares registrados en BTC Map / OpenStreetMap, datos del @@date@@.",
     "btc_stat_places": "lugares registrados",
     "btc_stat_ln": "marcados con Lightning",
     "btc_stat_chain": "marcados on-chain",
@@ -423,9 +427,9 @@ ES = {
     "vsw_all": "Todos los diseños",
     "vsw_all_short": "Todos",
     "vx_title": "Diseños | Bitcoin Lago Community",
-    "vx_description": "Vistas previas de diseño del sitio Bitcoin Lago Community para el Lago de Atitlán. Cada diseño terminado comparte el contenido y los 117 lugares, en inglés y español.",
+    "vx_description": "Vistas previas de diseño del sitio Bitcoin Lago Community para el Lago de Atitlán. Cada diseño terminado comparte el contenido y los @@places@@ lugares, en inglés y español.",
     "vx_h1": "Compara los diseños terminados",
-    "vx_p": "Las mismas palabras, los mismos 117 lugares, el mismo inglés y español. Solo cambia el diseño. Abre uno y usa el selector de Diseño al pie de cualquier página para comparar.",
+    "vx_p": "Las mismas palabras, los mismos @@places@@ lugares, el mismo inglés y español. Solo cambia el diseño. Abre uno y usa el selector de Diseño al pie de cualquier página para comparar.",
     "vx_open": "Abrir diseño",
     "vx_baseline_h": "Primer diseño (base)",
     "vx_baseline_p": "La versión original, que sigue en la raíz de este sitio.",
@@ -823,4 +827,10 @@ TOURS_OFFER = [
      "Mercado de Chichicastenango", "Uno de los mercados más grandes de Guatemala, donde todavía se celebran ceremonias mayas.", "2052808647726485544"),
 ]
 
+LANGS = {"en": EN, "es": ES}
+
+# Swap the @@places@@ / @@date@@ tokens for the numbers in data/merchants.json.
+EN = livedata.fill(EN)
+ES = livedata.fill(ES)
+VARIANTS = livedata.fill(VARIANTS)
 LANGS = {"en": EN, "es": ES}

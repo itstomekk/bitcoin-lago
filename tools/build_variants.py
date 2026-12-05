@@ -913,7 +913,8 @@ def render_faq(lang, faq):
 def build_faq():
     if not FAQ_FILE.exists():
         return
-    faq = json.loads(FAQ_FILE.read_text(encoding="utf-8"))
+    import livedata
+    faq = livedata.fill(json.loads(FAQ_FILE.read_text(encoding="utf-8")))
     for lang in ("en", "es"):
         d = ROOT / ("faq" if lang == "en" else "es/faq")
         d.mkdir(parents=True, exist_ok=True)

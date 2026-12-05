@@ -31,9 +31,9 @@
     {
      "id": "pay-lightning",
      "q_en": "Is it Lightning or regular on-chain bitcoin?",
-     "a_en": "Lightning is the normal way. In the merchant data behind our map, 109 of the 117 places are tagged Lightning and 59 are tagged on-chain. If you are unsure, ask the merchant which one they prefer before you pay.",
+     "a_en": "Lightning is the normal way. In the merchant data behind our map, @@ln@@ of the @@places@@ places are tagged Lightning and @@onchain@@ are tagged on-chain. If you are unsure, ask the merchant which one they prefer before you pay.",
      "q_es": "¿Se paga con Lightning o con bitcoin normal (on-chain)?",
-     "a_es": "Lightning es la forma normal de pagar. En los datos de comercios detrás de nuestro mapa, 109 de los 117 lugares están marcados con Lightning y 59 con on-chain. Si tienes dudas, pregunta al comercio cuál prefiere antes de pagar.",
+     "a_es": "Lightning es la forma normal de pagar. En los datos de comercios detrás de nuestro mapa, @@ln@@ de los @@places@@ lugares están marcados con Lightning y @@onchain@@ con on-chain. Si tienes dudas, pregunta al comercio cuál prefiere antes de pagar.",
      "src": [
       {
        "t": "BTC Map, Bitcoin Lago community",
@@ -83,9 +83,9 @@
     {
      "id": "pay-what",
      "q_en": "What can I pay for with bitcoin?",
-     "a_en": "Eliazar names coffee and chocolate tours, food, cycling, paragliding, ATVs and a boat to other towns, and says you can rent an apartment or pay a hotel in bitcoin. Our map lists 21 restaurants, 15 cafes and 13 hotels among its 117 places. A 2023 radio guest also mentioned a bitcoin boat, a tuk tuk, grill restaurants and a way to buy supermarket gift cards.",
+     "a_en": "Eliazar names coffee and chocolate tours, food, cycling, paragliding, ATVs and a boat to other towns, and says you can rent an apartment or pay a hotel in bitcoin. Our map lists @@restaurants@@ restaurants, @@cafes@@ cafes and @@hotels@@ hotels among its @@places@@ places. A 2023 radio guest also mentioned a bitcoin boat, a tuk tuk, grill restaurants and a way to buy supermarket gift cards.",
      "q_es": "¿Qué puedo pagar con bitcoin?",
-     "a_es": "Eliazar menciona tours de café y chocolate, comida, bicicleta, parapente, cuatrimotos y un bote a otros pueblos, y dice que se puede alquilar un apartamento o pagar un hotel con bitcoin. Nuestro mapa lista 21 restaurantes, 15 cafés y 13 hoteles entre sus 117 lugares. Un invitado de radio en 2023 también habló de una lancha bitcoin, un tuc tuc, churrasquerías y una forma de comprar tarjetas de regalo para supermercados.",
+     "a_es": "Eliazar menciona tours de café y chocolate, comida, bicicleta, parapente, cuatrimotos y un bote a otros pueblos, y dice que se puede alquilar un apartamento o pagar un hotel con bitcoin. Nuestro mapa lista @@restaurants@@ restaurantes, @@cafes@@ cafés y @@hotels@@ hoteles entre sus @@places@@ lugares. Un invitado de radio en 2023 también habló de una lancha bitcoin, un tuc tuc, churrasquerías y una forma de comprar tarjetas de regalo para supermercados.",
      "src": [
       {
        "t": "Eliazar on Bitcoinismo (Spanish), 18:36",
