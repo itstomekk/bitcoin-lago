@@ -28,7 +28,7 @@
     <h1 id="hero-h1">{{hero_h1}}</h1>
     <p class="lede">{{hero_sub}}</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#community" data-config-link="whatsapp" data-placeholder="whatsapp-invite-url">{{icon:whatsapp-logo}}{{cta_whatsapp}}</a>
+      <a class="btn btn-primary" href="#join">{{icon:whatsapp-logo}}{{cta_whatsapp}}</a>
       <a class="btn btn-ghost" href="#bitcoin">{{icon:map-pin}}{{cta_merchants}}</a>
     </div>
   </div>
@@ -101,7 +101,16 @@
     <span class="sec-num">{{maya:6|maya maya-lg}}</span>
     <h2 id="expats-h2">{{expats_h2}}</h2>
     <p class="lead">{{expats_p}}</p>
-    <a class="btn btn-primary" href="#expats" data-config-link="expatContact" data-placeholder="expat-contact">{{expats_cta}}</a>
+    <form class="join" id="join" novalidate onsubmit="return false" data-endpoint-key="signupUrl">
+      <h3>{{join_h}}</h3>
+      <p>{{join_p}}</p>
+      <div class="field"><label for="join-contact">{{join_contact}}</label><input id="join-contact" name="contact" type="text" inputmode="email" autocomplete="email" placeholder="{{join_contact_ph}}" required></div>
+      <div class="field"><label for="join-name">{{join_name}}</label><input id="join-name" name="name" type="text" autocomplete="name"></div>
+      <input class="hp" name="_honey" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-primary" type="submit">{{join_send}}</button>
+      <p class="join-note">{{join_note}}</p>
+      <p class="join-msg" role="status" aria-live="polite" data-ok="{{join_ok}}" data-err="{{join_err}}" data-bad="{{join_bad}}"></p>
+    </form>
   </div>
 </section>
 

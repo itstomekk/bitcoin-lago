@@ -102,7 +102,7 @@ def finder(T, console=False):
 def community(T):
     """The five community tiles (same content in every design; layout is up to each stylesheet)."""
     return f'''<article class="tile tile-wa reveal">{BP.icon("whatsapp-logo")}<h3>{T["wa_h"]}</h3><p>{T["wa_p"]}</p>
-  <a class="btn btn-primary" href="#community" data-config-link="whatsapp" data-placeholder="whatsapp-invite-url">{T["cta_whatsapp"]}</a></article>
+  <a class="btn btn-primary" href="#join">{T["cta_whatsapp"]}</a></article>
 <article class="tile tile-meet reveal">{BP.icon("calendar-blank")}<h3>{T["meet_h"]}</h3><p>{T["meet_p"]}</p>
   <ul class="plain"><li>{T["meet_when"]}</li><li>{T["meet_where"]}</li></ul><p><a class="link-arrow" href="{C.X_ELI}" rel="noopener">@JUN_AJPU_btc{BP.icon("arrow-up-right")}</a></p></article>
 <article class="tile tile-school reveal">{BP.icon("graduation-cap")}<h3>{T["school_h"]}</h3><p>{T["school_p"]}</p>

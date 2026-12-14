@@ -544,3 +544,17 @@ input[type="search"], select { border-radius: 2px; }
 .wp-paper .wp-refs, .wp-paper .wp-fns { font-size: .92em; overflow-wrap: anywhere; }
 .wp-paper .wp-tnote { margin-top: 2em; font-size: .92em; }
 .wp-paper .wp-fnref a { text-decoration: none; }
+
+/* Join form (Newcomers section): contact goes to the signup Worker */
+.join { background: var(--indigo); color: #fff; padding: clamp(1.2rem, 2.5vw, 1.8rem); display: grid; gap: 0.8rem; margin-top: 1.4rem; max-width: 34rem; --muted: #dfe3fb; }
+.join h3 { margin: 0; font-size: 1.3rem; color: #fff; }
+.join p { margin: 0; }
+.join label { color: #fff; }
+.join input[type="text"] { width: 100%; font: inherit; font-size: 1rem; padding: 0.7rem 0.8rem; border: 2px solid transparent; border-radius: 2px; background: #fff; color: #1b1410; }
+.join input[type="text"]:focus { outline: 3px solid var(--marigold); outline-offset: 1px; }
+.join .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.join .btn-primary { justify-self: start; background: var(--marigold); border-color: var(--marigold); color: #1b1410; }
+.join .join-note { font-size: 0.85rem; color: var(--muted); }
+.join .join-msg { font-weight: 600; min-height: 1.4em; }
+.join .join-msg.is-ok { color: #b8f0c8; }
+.join .join-msg.is-err { color: #ffd2c4; }

@@ -12,3 +12,6 @@
   history sections. Unknown facts are visible `data-placeholder` badges (see HANDOFF.md).
 - Wikimedia Commons photos only, with per-photo credit. Four dead merchant website links left out.
 - QA scripts and reports in `qa/`.
+
+## 2026-12-14 (branch join-form, local only)
+- Newcomers: "Join" form (e-mail, WhatsApp number or npub) replaces the public WhatsApp group link; hero and community tile buttons now point to `#join`. Contacts go to the `lago-signup` Worker (`../lago-signup-worker`, not deployed yet). `config.js` `whatsapp` emptied, `signupUrl` added.

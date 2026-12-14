@@ -116,6 +116,32 @@
       window.open('https://wa.me/' + num + '?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
     });
   }
+  /* ---------- 2c. "Join" form: contact goes to the signup Worker; the WhatsApp group link is never on the page ---------- */
+  var join = $('#join');
+  if (join) {
+    join.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var msg = join.querySelector('.join-msg'), btn = join.querySelector('button[type="submit"]');
+      var url = String(cfg.signupUrl || '').trim();
+      function say(k, ok) { msg.textContent = msg.getAttribute('data-' + k) || ''; msg.className = 'join-msg ' + (ok ? 'is-ok' : 'is-err'); }
+      var f = join.elements, contact = String(f.contact.value || '').trim();
+      var compact = contact.replace(/[\s().-]/g, '');
+      var okFmt = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(contact) || /^\+?[0-9]{8,15}$/.test(compact) || /^npub1[023456789acdefghjklmnpqrstuvwxyz]{58}$/i.test(contact);
+      if (!okFmt) { say('bad', false); f.contact.focus(); return; }
+      if (!url) { say('err', false); return; }
+      btn.disabled = true;
+      fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ contact: contact, name: String(f.name.value || '').trim(), _honey: f._honey.value }) })
+        .then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }); })
+        .then(function (x) {
+          if (x.d && x.d.ok) { say('ok', true); join.reset(); }
+          else if (x.s === 422) say('bad', false);
+          else say('err', false);
+        })
+        .catch(function () { say('err', false); })
+        .then(function () { btn.disabled = false; });
+    });
+  }
   $all('[data-hide-if]').forEach(function (n) {
     if (String(cfg[n.getAttribute('data-hide-if')] || '').trim()) n.hidden = true;
   });

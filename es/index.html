@@ -86,7 +86,7 @@
     <h1 id="hero-h1">El Lago de Atitlán y la comunidad Bitcoin que vive aquí</h1>
     <p class="lede">Tres volcanes, pueblos mayas a la orilla y un grupo fuerte de personas que pagan, enseñan y reciben con Bitcoin.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#community" data-config-link="whatsapp" data-placeholder="whatsapp-invite-url"><svg class="ico" aria-hidden="true" focusable="false"><use href="../icons.svg#i-whatsapp-logo"/></svg>Únete a WhatsApp</a>
+      <a class="btn btn-primary" href="#join"><svg class="ico" aria-hidden="true" focusable="false"><use href="../icons.svg#i-whatsapp-logo"/></svg>Únete a la comunidad</a>
       <a class="btn btn-ghost" href="#bitcoin"><svg class="ico" aria-hidden="true" focusable="false"><use href="../icons.svg#i-map-pin"/></svg>Encuentra un comercio</a>
     </div>
   </div>
@@ -144,8 +144,8 @@
 
 <section class="scr community" id="community" aria-labelledby="community-h2">
   <div class="sec-head reveal"><span class="sec-num"><svg class="maya maya-lg" viewBox="0 0 36 8" aria-hidden="true" focusable="false" fill="currentColor"><circle cx="3.0" cy="4" r="3.1"/><circle cx="13.0" cy="4" r="3.1"/><circle cx="23.0" cy="4" r="3.1"/><circle cx="33.0" cy="4" r="3.1"/></svg></span><h2 id="community-h2">Una comunidad que se reúne, enseña y da la bienvenida</h2></div>
-  <div class="bento"><article class="tile tile-wa reveal"><svg class="ico" aria-hidden="true" focusable="false"><use href="../icons.svg#i-whatsapp-logo"/></svg><h3>Nuestro grupo de WhatsApp</h3><p>La forma más fácil de conocer a la comunidad, hacer una pregunta o enterarte del próximo encuentro.</p>
-  <a class="btn btn-primary" href="#community" data-config-link="whatsapp" data-placeholder="whatsapp-invite-url">Únete a WhatsApp</a></article>
+  <div class="bento"><article class="tile tile-wa reveal"><svg class="ico" aria-hidden="true" focusable="false"><use href="../icons.svg#i-whatsapp-logo"/></svg><h3>Nuestro grupo de la comunidad</h3><p>La forma más fácil de conocer a la comunidad, hacer una pregunta o enterarte del próximo encuentro.</p>
+  <a class="btn btn-primary" href="#join">Únete a la comunidad</a></article>
 <article class="tile tile-meet reveal"><svg class="ico" aria-hidden="true" focusable="false"><use href="../icons.svg#i-calendar-blank"/></svg><h3>Encuentros</h3><p>Una vez al mes nos reunimos en Panajachel para hablar de Bitcoin, intercambiar sats y tomar café local.</p>
   <ul class="plain"><li>Cada mes. Cada fecha se publica en X en @JUN_AJPU_btc.</li><li>Panajachel. El lugar se anuncia con cada fecha.</li></ul><p><a class="link-arrow" href="https://x.com/JUN_AJPU_btc" rel="noopener">@JUN_AJPU_btc<svg class="ico" aria-hidden="true" focusable="false"><use href="../icons.svg#i-arrow-up-right"/></svg></a></p></article>
 <article class="tile tile-school reveal"><svg class="ico" aria-hidden="true" focusable="false"><use href="../icons.svg#i-graduation-cap"/></svg><h3>Bitcoin en las escuelas</h3><p>Desde 2023 damos cursos de Bitcoin con diploma, desde escuelas primarias hasta universidades. Los estudiantes hacen sus primeros pagos con Lightning en clase.</p>
@@ -186,7 +186,16 @@
     <span class="sec-num"><svg class="maya maya-lg" viewBox="0 0 36 16" aria-hidden="true" focusable="false" fill="currentColor"><circle cx="18.0" cy="4" r="3.1"/><rect x="3" y="11" width="30" height="5.2" rx="2.6"/></svg></span>
     <h2 id="expats-h2">¿Recién llegaste al lago?</h2>
     <p class="lead">Hay un grupo de extranjeros que viven en el lago y los atendemos. Ayudamos a cualquier persona a integrarse a la comunidad Bitcoin de aquí, ya sea que estés de visita, pases una temporada o te quedes a vivir.</p>
-    <a class="btn btn-primary" href="#expats" data-config-link="expatContact" data-placeholder="expat-contact">Escríbenos</a>
+    <form class="join" id="join" novalidate onsubmit="return false" data-endpoint-key="signupUrl">
+      <h3>Recibe el enlace a nuestro grupo de WhatsApp</h3>
+      <p>Deja tu correo, tu número de WhatsApp o tu npub y te enviamos la invitación. También te avisamos del próximo encuentro.</p>
+      <div class="field"><label for="join-contact">Correo, número de WhatsApp o npub</label><input id="join-contact" name="contact" type="text" inputmode="email" autocomplete="email" placeholder="Correo, teléfono o npub" required></div>
+      <div class="field"><label for="join-name">Tu nombre (opcional)</label><input id="join-name" name="name" type="text" autocomplete="name"></div>
+      <input class="hp" name="_honey" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-primary" type="submit">Envíame el enlace</button>
+      <p class="join-note">Usamos tu contacto solo para enviarte la invitación y noticias de Bitcoin Lago. Nunca lo compartimos.</p>
+      <p class="join-msg" role="status" aria-live="polite" data-ok="¡Gracias! Te enviaremos la invitación pronto." data-err="Algo salió mal. Inténtalo de nuevo en un momento." data-bad="Escribe un correo, un número de WhatsApp con código de país o un npub."></p>
+    </form>
   </div>
 </section>
 
