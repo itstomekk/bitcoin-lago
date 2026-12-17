@@ -241,7 +241,7 @@
     if (p.facebook) { var fb = safeUrl(p.facebook); if (fb) fact(null, link(fb, 'Facebook')); }
     if (p.instagram) fact(null, link('https://www.instagram.com/' + encodeURIComponent(p.instagram.replace(/^@/, '')) + '/', 'Instagram'));
     if (p.hours) fact(I18N.hours, doc.createTextNode(p.hours));
-    fact(null, doc.createTextNode(p.survey ? I18N.survey.replace('{d}', p.survey) : I18N.survey_none));
+    fact(null, doc.createTextNode(p.checked ? I18N.survey.replace('{d}', p.checked) : I18N.survey_none));
     li.appendChild(facts);
 
     var b = el('button', 'btn btn-quiet', I18N.show_on_map);
@@ -260,7 +260,17 @@
     return d;
   }
 
+  var recentOnly = $('#recent-only');
+  var now = new Date(), today = now.toISOString().slice(0, 10);
+  var cutoff = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - 3, 1));
+  var lastDay = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - 2, 0)).getUTCDate();
+  cutoff.setUTCDate(Math.min(now.getUTCDate(), lastDay));
+  var since = cutoff.toISOString().slice(0, 10);
+  function recent(p) {
+    return !!p.checked && p.checked >= since && p.checked <= today;
+  }
   function matches(p) {
+    if (recentOnly && recentOnly.checked && !recent(p)) return false;
     if (state.group && p.group !== state.group) return false;
     if (state.town && p.town !== state.town) return false;
     if (state.q) {
@@ -298,6 +308,7 @@
     var p = places.filter(function (x) { return x.id === id; })[0];
     if (!p || !map) return;
     if (resetFilters) {
+      if (recentOnly && !recent(p)) recentOnly.checked = false;
       state.q = ''; state.group = ''; state.town = '';
       $('#q').value = ''; $('#town').value = '';
       apply(false);
@@ -379,6 +390,7 @@
       qTimer = setTimeout(function () { state.q = v; apply(true); }, 160);
     });
     $('#town').addEventListener('change', function (e) { state.town = e.target.value; apply(true); });
+    if (recentOnly) recentOnly.addEventListener('change', function () { apply(true); });
     $('#reset').addEventListener('click', function () {
       state = { q: '', group: '', town: '' };
       $('#q').value = ''; $('#town').value = '';

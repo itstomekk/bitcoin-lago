@@ -48,6 +48,18 @@ sys.path.insert(0, str(ROOT / "tools"))
 import livedata  # noqa: E402
 EXPECT = livedata.S["places"]  # live from data/merchants.json; was hardcoded 117
 DATA_DATE = livedata.S["date"]
+def check_recent(pg, label):
+    import calendar, datetime, json
+    now = datetime.datetime.now(datetime.timezone.utc).date()
+    y, m = divmod(now.year * 12 + now.month - 4, 12)
+    start = datetime.date(y, m+1, min(now.day, calendar.monthrange(y, m+1)[1]))
+    records = json.loads((ROOT / 'data/merchants.json').read_text(encoding='utf8'))['places']
+    n = sum(start.isoformat() <= (p.get('checked') or '') <= now.isoformat() for p in records)
+    observed = pg.evaluate('([LBC_STATE.visibleCards(), LBC_STATE.markers()])')
+    gate(f'{label} recent listings by default', pg.is_checked('#recent-only') and observed == [n, n], [n, observed])
+    pg.uncheck('#recent-only')
+    pg.wait_for_function('() => LBC_STATE.markers() === LBC_STATE.places()')
+
 results = []
 PLACEHOLDERS = set()
 
@@ -282,6 +294,7 @@ def variant(browser, vid):
         fill = pg.evaluate(FILL_JS)
         gate(f"{L} every section fills the screen (>=0.95 of viewport height)", all(r >= 0.95 for _, r in fill), fill)
 
+        check_recent(pg, L)
         st_ = pg.evaluate("document.getElementById('map').dataset.state")
         paths = pg.evaluate("document.querySelectorAll('#map path.leaflet-interactive').length")
         cards = pg.evaluate("document.querySelectorAll('#cards .card').length")
@@ -385,6 +398,7 @@ def variant(browser, vid):
             const hit = (b) => { if (!b) return false; const r = b.getBoundingClientRect(); return r.width && a.right > r.left + 1 && a.left < r.right && a.bottom > r.top && a.top < r.bottom; };
             return {brandRight: Math.round(a.right), overlapCta: hit(cta), overlapMenu: hit(m)}; }""")
         gate(f"{L} brand does not overlap its CTA or menu button at 390", not hdr["overlapCta"] and not hdr["overlapMenu"], hdr)
+        check_recent(pg, L + " mobile")
         gate(f"{L} {EXPECT} markers at 390", pg.evaluate("document.querySelectorAll('#map path.leaflet-interactive').length") == EXPECT, "ok")
         menu = pg.locator(".menu-btn")
         if menu.count():

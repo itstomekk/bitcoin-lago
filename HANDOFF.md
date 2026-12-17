@@ -22,7 +22,7 @@ The English and Spanish canonical pages (home, story, blog index, FAQ, 12 video 
 - Tz'utujil (south shore) would follow the same pattern if wanted.
 
 ## Review page `/review/`, added 2026-10-26
-- Single-file page (Kaqchikel line review + 26 questions for Eliazar, `#eliazar`). Source and tests live in `C:/Users/Lenovo/Hermes/projects/community/lago-bitcoin/translation-review/`; rebuild there (`python build.py`), then copy `dist/index.html` to `review/index.html` here. noindex; `robots.txt` already disallows all. Answers go to Tomek as encrypted Nostr DMs; no server.
+- Single-file page. `/review/` and `#eliazar` open ten bilingual follow-ups (2026-12-17), isolated from earlier drafts; `#kaqchikel` retains the translation review. EN and ES content reflects the December review. By default only map records with a check in the past three months appear. Uncheck the filter to see all listings; neither count measures active acceptance. Source and tests live in `C:/Users/Lenovo/Hermes/projects/community/lago-bitcoin/translation-review/`; rebuild there (`python build.py`), then copy `dist/index.html` to `review/index.html` here. noindex; `robots.txt` already disallows all. Answers go to Tomek as encrypted Nostr DMs; no server.
 
 ## How the site is built (plain language)
 

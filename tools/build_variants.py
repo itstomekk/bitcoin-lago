@@ -87,6 +87,7 @@ def finder(T, console=False):
     <div class="field"><label for="town">{T["town_label"]}</label><select id="town"><option value="">{T["town_all"]}</option></select></div>
     <button class="btn btn-quiet" id="reset" type="button">{T["reset"]}</button>
   </div>
+  <label style="display:flex;gap:.6rem;align-items:center;min-height:44px;cursor:pointer"><input style="width:1.3rem;height:1.3rem;flex:none" id="recent-only" type="checkbox" checked> {T["recent_label"]}</label>
   <div class="chips" id="chips" role="group" aria-label="{T["chips_label"]}"></div>
   <p class="count" id="count" role="status" aria-live="polite"></p>"""
     mapbox = f'<div class="map-col"><div id="map" role="region" aria-label="{T["map_label"]}" data-loading="{T["map_loading"]}" data-error="{T["map_error"]}"></div></div>'
@@ -281,7 +282,7 @@ FOOT = '''
 <script type="application/json" id="i18n">{{@i18n_json}}</script>
 <script src="{{p}}config.js"></script>
 <script src="{{p}}vendor/leaflet/leaflet.js"></script>
-<script src="{{p}}v/app.js" defer></script>
+<script src="{{p}}v/app.js?v=20261217" defer></script>
 <script data-goatcounter="https://btclago.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
