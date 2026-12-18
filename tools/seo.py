@@ -137,8 +137,8 @@ def extra_meta(T):
 
 
 def write_manifest():
-    photo = json.loads((ROOT/'data/photos.json').read_text(encoding='utf-8'))['hero']
-    manifest = {'base_url': BASE, 'width':1200, 'height':630, 'preview_noindex':True, 'license': 'CC BY-SA 4.0 for the adapted lake photograph; existing brand marks excluded. Photo cropped and combined with typography.', 'photo':photo, 'pages':records()}
+    photo = json.loads((ROOT/'data/photos.json').read_text(encoding='utf-8'))['sunrise']
+    manifest = {'base_url': BASE, 'width':1200, 'height':630, 'preview_noindex':True, 'license': 'CC BY-SA 2.0 for the adapted lake photograph; the existing site logo is used unmodified apart from trimming its margin and excluded from the licence. Photo cropped and combined with typography.', 'photo':photo, 'pages':records()}
     out = ROOT/'images/og'; out.mkdir(parents=True, exist_ok=True)
     (out/'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     return manifest
