@@ -887,6 +887,16 @@ def render_faq(lang, faq):
     for g in faq["groups"]:
         items = []
         for it in g["items"]:
+            extra = ""
+            answer = it["a_" + lang]
+            if it["id"] == "pay-kaq":
+                data = json.loads(FAQ_FILE.with_name("kaq.json").read_text(encoding="utf-8"))
+                tr = {x["key"]: x["kaq"] for x in data["strings"]}
+                parts = [tr[k] for k in ("title", "lead", "how_h", "step1", "step2", "step3")]
+                assert all(parts)
+                answer += ": " + " ".join(parts)
+                title, lead, heading, *steps = map(escape, parts)
+                extra = f'<div lang="cak"><strong>{title}</strong><p>{lead}</p><strong>{heading}</strong><ol>' + ''.join(f'<li>{x}</li>' for x in steps) + '</ol></div>'
             srcs = []
             for s in it.get("src", []):
                 u = s.get("u") or ""
@@ -898,8 +908,8 @@ def render_faq(lang, faq):
             conf = f'<p class="faq-confirm">{F["confirm"]}</p>' if it.get("confirm") else ""
             src = f'<p class="src">{F["src"]}: {"; ".join(srcs)}</p>' if srcs else ""
             items.append(f'<details class="faq-item" id="{escape(it["id"], quote=True)}"><summary>{escape(it["q_" + lang])}</summary>'
-                         f'<div class="faq-a"><p>{escape(it["a_" + lang])}</p>{conf}{src}</div></details>')
-            ld.append({"@type": "Question", "name": it["q_" + lang], "acceptedAnswer": {"@type": "Answer", "text": it["a_" + lang]}})
+                         f'<div class="faq-a"><p>{escape(it["a_" + lang])}</p>{extra}{conf}{src}</div></details>')
+            ld.append({"@type": "Question", "name": it["q_" + lang], "acceptedAnswer": {"@type": "Answer", "text": answer}})
         groups.append(f'<section class="faq-group" aria-labelledby="fq-{g["id"]}"><h2 id="fq-{g["id"]}">{escape(g["h_" + lang])}</h2>{"".join(items)}</section>')
     toc = "".join(f'<a href="#fq-{g["id"]}">{escape(g["h_" + lang])}</a>' for g in faq["groups"])
     jsonld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": ld}, ensure_ascii=False).replace("</", "<\\/")

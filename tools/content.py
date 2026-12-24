@@ -15,7 +15,7 @@ Strings ending in _html may contain simple inline HTML (links, <strong>).
 """
 
 SITE_URL = "https://itstomekk.github.io/bitcoin-lago/"
-LAST_UPDATED = "2026-12-17"
+LAST_UPDATED = "2026-12-21"
 import sys as _sys, pathlib as _pl  # noqa: E402
 _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))
 import livedata  # noqa: E402
@@ -203,8 +203,8 @@ EN = {
     "wa_p": "The easiest way to meet the community, ask a question or hear about the next meetup.",
     "meet_h": "Meetups",
     "meet_p": "New to the lake? Join us in Panajachel to meet local merchants, try a Lightning payment or ask your first question about Bitcoin.",
-    "meet_when": "Ask in the WhatsApp group for the next confirmed date.",
-    "meet_where": "We share the venue once it is confirmed.",
+    "meet_when": "25 January 2027. Confirm the time in the community WhatsApp group.",
+    "meet_where": "Café Hidden, Panajachel.",
     "school_h": "Bitcoin in schools",
     "school_p": "In 2026 we taught Bitcoin in more than three schools around the lake. Adults learn with us too. One of the first exercises is to make a Lightning payment.",
     "school_list": "So far: Centro Educativo Josué, LTK School, Colegio Ebenezer, AMA School, INEDSC in Santa Catarina Palopó, Ciencias Comerciales in Sololá (200 students per course) and UVG Altiplano.",
@@ -388,8 +388,8 @@ ES = {
     "wa_p": "La forma más fácil de conocer a la comunidad, hacer una pregunta o enterarte del próximo encuentro.",
     "meet_h": "Encuentros",
     "meet_p": "¿Acabas de llegar al lago? Ven a Panajachel para conocer a comerciantes locales, probar un pago por Lightning o hacer tu primera pregunta sobre Bitcoin.",
-    "meet_when": "Pregunta en el grupo de WhatsApp por la próxima fecha confirmada.",
-    "meet_where": "Compartimos el lugar cuando esté confirmado.",
+    "meet_when": "25 de enero de 2027. Confirma la hora en el grupo de WhatsApp de la comunidad.",
+    "meet_where": "Café Hidden, Panajachel.",
     "school_h": "Bitcoin en las escuelas",
     "school_p": "En 2026 enseñamos Bitcoin en más de tres escuelas alrededor del lago. También damos clases a adultos. Uno de los primeros ejercicios es hacer un pago por Lightning.",
     "school_list": "Hasta ahora: Centro Educativo Josué, LTK School, Colegio Ebenezer, AMA School, INEDSC en Santa Catarina Palopó, Ciencias Comerciales en Sololá (200 estudiantes por curso) y la UVG Altiplano.",

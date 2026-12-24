@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-21",
  "groups": [
   {
    "id": "pay",
@@ -135,6 +135,20 @@
       }
      ],
      "confirm": false
+    },
+    {
+     "id": "pay-kaq",
+     "q_en": "How do I pay in bitcoin? A guide in Kaqchikel",
+     "q_es": "¿Cómo pago con bitcoin? Guía en kaqchikel",
+     "a_en": "Kaqchikel (Panajachel)",
+     "a_es": "Kaqchikel (Panajachel)",
+     "src": [
+      {
+       "t": "Eliazar, December 2026",
+       "u": ""
+      }
+     ],
+     "confirm": false
     }
    ]
   },
@@ -190,9 +204,9 @@
     {
      "id": "wallet-new",
      "q_en": "I have never used bitcoin. Can someone help me get started?",
-     "a_en": "Yes. Ask in the community WhatsApp group for help with a small first payment. If someone contacts you unexpectedly asking for money, stop. Do not send funds or share your wallet recovery words.",
+     "a_en": "Yes. Try a few small payments with someone you trust who speaks your language. Ask in the community WhatsApp group for help with a small first payment. If someone contacts you unexpectedly asking for money, stop. Do not send funds or share your wallet recovery words.",
      "q_es": "Nunca he usado bitcoin. ¿Alguien puede ayudarme a empezar?",
-     "a_es": "Sí. Pide ayuda en el grupo de WhatsApp de la comunidad para hacer un primer pago pequeño. Si alguien te escribe de repente para pedirte dinero, detente. No envíes fondos ni compartas las palabras de recuperación de tu billetera.",
+     "a_es": "Sí. Practica con varios pagos pequeños con alguien de confianza que hable tu idioma. Pide ayuda en el grupo de WhatsApp de la comunidad para hacer un primer pago pequeño. Si alguien te escribe de repente para pedirte dinero, detente. No envíes fondos ni compartas las palabras de recuperación de tu billetera.",
      "src": [
       {
        "t": "Eliazar on Bitcoinismo (Spanish), 6:58",
@@ -208,6 +222,10 @@
       },
       {
        "t": "Bitcoin Lago, December 2026 / diciembre de 2026",
+       "u": ""
+      },
+      {
+       "t": "Eliazar, December 2026",
        "u": ""
       }
      ],
@@ -277,9 +295,9 @@
     {
      "id": "cash-change",
      "q_en": "Can I turn bitcoin into quetzales, or leftover quetzales back into bitcoin?",
-     "a_en": "Do not plan on an exchange in either direction as a visitor. Ask the community before your trip. Agree on the rate and fees in advance and do not send money to someone who contacts you out of the blue.",
+     "a_en": "The team only considers changing sats into quetzales for visitors in emergencies. Bring cash and do not rely on this option.",
      "q_es": "¿Puedo cambiar bitcoin por quetzales, o los quetzales que me sobren por bitcoin?",
-     "a_es": "Si vienes de visita, no des por hecho que podrás cambiar en ninguno de los dos sentidos. Consulta con la comunidad antes de viajar. Acuerda la tasa y las comisiones de antemano y no envíes dinero a alguien que te escriba sin que lo hayas solicitado.",
+     "a_es": "El equipo solo considera cambiar sats por quetzales a visitantes en emergencias. Lleva efectivo y no dependas de esta opción.",
      "src": [
       {
        "t": "Eliazar on Bitcoinismo (Spanish), 10:13",
@@ -291,6 +309,10 @@
       },
       {
        "t": "Bitcoin Lago, December 2026 / diciembre de 2026",
+       "u": ""
+      },
+      {
+       "t": "Eliazar, December 2026",
        "u": ""
       }
      ],
@@ -388,9 +410,9 @@
     {
      "id": "transport-boat",
      "q_en": "Can I take a boat to other lake towns and pay in bitcoin?",
-     "a_en": "Ask Atitlán Bitcoin Tours about hiring the private Bitcoin boat from Panajachel. Confirm your destination, pier, departure time, fare and payment method. Public boats are separate. Bring quetzales.",
+     "a_en": "The team can arrange the private boat for you or put you in touch with the operator on WhatsApp. Ask Atitlán Bitcoin Tours about hiring the private Bitcoin boat from Panajachel. Confirm your destination, pier, departure time, fare and payment method. Public boats are separate. Bring quetzales.",
      "q_es": "¿Puedo tomar una lancha a otros pueblos del lago y pagar en bitcoin?",
-     "a_es": "Consulta con Atitlán Bitcoin Tours para contratar la lancha Bitcoin privada desde Panajachel. Confirma el destino, el muelle, la hora de salida, la tarifa y la forma de pago. Las lanchas públicas son otro servicio. Lleva quetzales.",
+     "a_es": "El equipo puede reservar la lancha privada por ti o ponerte en contacto con el operador por WhatsApp. Consulta con Atitlán Bitcoin Tours para contratar la lancha Bitcoin privada desde Panajachel. Confirma el destino, el muelle, la hora de salida, la tarifa y la forma de pago. Las lanchas públicas son otro servicio. Lleva quetzales.",
      "src": [
       {
        "t": "Eliazar, voice answers, November 2026",
@@ -414,6 +436,10 @@
       },
       {
        "t": "Bitcoin Lago, December 2026 / diciembre de 2026",
+       "u": ""
+      },
+      {
+       "t": "Eliazar, December 2026",
        "u": ""
       }
      ],
@@ -648,9 +674,9 @@
     {
      "id": "community-meetup",
      "q_en": "Is there a meetup I can join?",
-     "a_en": "Yes. Ask in the community WhatsApp group or check with Eliazar (@JUN_AJPU_btc) before traveling to Panajachel. The team shares the date and venue once both are confirmed.",
+     "a_en": "Eliazar announced a meetup at Café Hidden in Panajachel for 25 January 2027. Check the community WhatsApp group for the time and any changes.",
      "q_es": "¿Hay algún encuentro al que pueda ir?",
-     "a_es": "Sí. Pregunta en el grupo de WhatsApp de la comunidad o consulta con Eliazar (@JUN_AJPU_btc) antes de viajar a Panajachel. El equipo comparte la fecha y el lugar cuando ambos están confirmados.",
+     "a_es": "Eliazar anunció un encuentro en Café Hidden, Panajachel, para el 25 de enero de 2027. Confirma la hora y cualquier cambio en el grupo de WhatsApp de la comunidad.",
      "src": [
       {
        "t": "Meetups on this page",
@@ -666,6 +692,10 @@
       },
       {
        "t": "Bitcoin Lago, December 2026 / diciembre de 2026",
+       "u": ""
+      },
+      {
+       "t": "Eliazar, December 2026",
        "u": ""
       }
      ],
@@ -839,9 +869,9 @@
     {
      "id": "help-volunteer",
      "q_en": "Can I volunteer?",
-     "a_en": "Yes. The team welcomes volunteers for six weeks to two months. Tell Eliazar your dates, languages and experience. You could help local people learn to use bitcoin or support fundraising. Agree on a role before making travel plans.",
+     "a_en": "Yes. The team especially needs someone to organize meetups. The team welcomes volunteers for six weeks to two months. Tell Eliazar your dates, languages and experience. You could help local people learn to use bitcoin or support fundraising. Agree on a role before making travel plans.",
      "q_es": "¿Puedo ser voluntario?",
-     "a_es": "Sí. El equipo recibe voluntarios por períodos de seis semanas a dos meses. Cuéntale a Eliazar tus fechas, idiomas y experiencia. Puedes ayudar a enseñar a usar bitcoin o apoyar la recaudación de fondos. Acuerda tu tarea antes de planear el viaje.",
+     "a_es": "Sí. Lo más urgente es contar con alguien que organice los encuentros. El equipo recibe voluntarios por períodos de seis semanas a dos meses. Cuéntale a Eliazar tus fechas, idiomas y experiencia. Puedes ayudar a enseñar a usar bitcoin o apoyar la recaudación de fondos. Acuerda tu tarea antes de planear el viaje.",
      "src": [
       {
        "t": "Eliazar, voice answers, November 2026",
@@ -862,6 +892,10 @@
       {
        "t": "Bitcoin Lago, December 2026 / diciembre de 2026",
        "u": ""
+      },
+      {
+       "t": "Eliazar, December 2026",
+       "u": ""
       }
      ],
      "confirm": false
@@ -869,9 +903,9 @@
     {
      "id": "help-donate",
      "q_en": "Can I donate?",
-     "a_en": "Yes. Contact the team directly to ask what is needed. Verify any Lightning address or QR code with Eliazar through a channel you already trust. We have not published a payment address here.",
+     "a_en": "Yes. A QR code or username alone does not prove who receives the funds. Contact the team directly to ask what is needed. Verify any Lightning address or QR code with Eliazar through a channel you already trust. We have not published a payment address here.",
      "q_es": "¿Puedo donar?",
-     "a_es": "Sí. Pregunta al equipo qué hace falta. Verifica cualquier dirección Lightning o código QR con Eliazar por un canal de confianza que ya conozcas. Aquí no publicamos una dirección de pago.",
+     "a_es": "Sí. Un código QR o un nombre de usuario por sí solo no identifica al destinatario con certeza. Pregunta al equipo qué hace falta. Verifica cualquier dirección Lightning o código QR con Eliazar por un canal de confianza que ya conozcas. Aquí no publicamos una dirección de pago.",
      "src": [
       {
        "t": "Eliazar, voice answers, November 2026",
@@ -891,6 +925,10 @@
       },
       {
        "t": "Bitcoin Lago, December 2026 / diciembre de 2026",
+       "u": ""
+      },
+      {
+       "t": "Eliazar, December 2026",
        "u": ""
       }
      ],
